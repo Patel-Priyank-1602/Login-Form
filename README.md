@@ -15,6 +15,7 @@ A basic and clean Java Swing GUI application for a login form. It takes a userna
 
 - Java
 - Swing for GUI
+- jwt
 
 ## 🎯 How It Works
 
